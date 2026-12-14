@@ -22,6 +22,7 @@ import gallen2 from '../assets/gallen2.webp'
 import judeCover from '../assets/judeCover.png'
 import whyArtCover from '../assets/whyArtCover.png'
 import melissaCover from '../assets/melissaCover.png'
+import robHillCover from '../assets/robHillCover.png'
 
 
 type IssueDepartmentFeature = {
@@ -557,4 +558,32 @@ export const issueDepartments: IssueDepartments = {
   },
 },
 
+'issue-16': {
+  issueNumber: 16,
+
+  departments: {
+    'Art Is Commerce': {
+      artist: 'Mo Alimi',
+
+      title: 'The Geometry of Commerce',
+
+      description: [
+        'When does colour take over symbolism, and how does an artist scale a creative practice built on precision? Through the work of Rob Hill, Mo Alimi examines the intersection of geometric abstraction, cultural identity, craftsmanship, and commerce. An exploration of how a simple geometric form, inspired by the Egyptian pyramid, evolves into a distinctive visual language across portraiture, abstraction, textiles, and apparel.',
+
+        'From the multiplicity of meaning behind the triangle to the expressive power of colour and the human labour concealed within geometric precision, this essay questions the relationship between artistic intention, audience perception, and commercial value. Within the evolving creator economy, can an artist achieve economic growth without compromising the craftsmanship and individuality that make the work valuable?',
+      ],
+
+      image: robHillCover,
+
+      imageAlt:
+        'Art All Day Issue 16 editorial cover featuring Rob Hill’s geometric portrait against a vibrant yellow background, with angular facial structures, intricate textile patterns, and multicoloured apparel',
+
+      caption:
+        'The Geometry of Commerce — Rob Hill. Colour, symbolism and the economics of precision. An essay by Mo Alimi, Art All Day Issue 16',
+
+      link:
+        '/departments/the-geometry-of-commerce',
+    },
+  },
+},
 }

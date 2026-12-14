@@ -20,6 +20,7 @@ import judeCover from '../assets/judeCover.png'
 import whyArtCover from '../assets/whyArtCover.png'
 
 import melissaCover from '../assets/melissaCover.png'
+import robHillCover from '../assets/robHillCover.png'
 
 
 
@@ -611,7 +612,44 @@ openingStatement: [
   ],
 },
 
+{
+  slug: 'issue-16',
 
+  issueNumber: 16,
+  number: 'Issue 16',
+
+  title: 'The Geometry of Commerce',
+
+  headline:
+    'Colour, symbolism and the economics of precision: examining the relationship between artistic intention, craftsmanship, and commercial growth.',
+
+  date: 'December 2026',
+
+  status: 'Current Issue',
+
+  coverImage: robHillCover,
+
+  articleSlug: 'the-geometry-of-commerce',
+
+  description:
+    'The Geometry of Commerce explores the artistic practice of Rob Hill, whose distinctive geometric compositions bring together portraiture, abstraction, textiles, and apparel. Drawing inspiration from ancient Egyptian pyramids, Hill transforms the triangle into a visual language characterised by precision, repetition, and an expressive use of colour. Through formal analysis, cultural interpretation, and references to Adele Nozedar’s The Illustrated Signs & Symbols Sourcebook, Mo Alimi examines the distance between artistic intention, audience perception, and commercial value. Set against the evolving creator economy, the essay questions whether a labour-intensive artistic practice can achieve commercial growth without compromising the craftsmanship that makes it distinctive.',
+
+  openingStatement: [
+    'A symbol does not necessarily retain its original meaning as it travels through the world. What begins as a historical reference can evolve into an aesthetic language, acquiring new interpretations through colour, material, and human experience. Somewhere along the way, I find myself wondering when colour takes over symbolism.',
+
+    'In Issue 16, Mo Alimi examines the geometric world of Rob Hill, tracing his creative journey from early experimentation with apparel and the visual culture of the 1990s to a disciplined artistic practice inspired by the Egyptian pyramid. Through portraiture, geometric abstraction, and textile compositions, the essay explores the complexities of symbolism, cultural belonging, and the expressive possibilities of colour.',
+
+    'Beyond the pyramid lies another consideration: the economics of precision. The time, masking tape, patience, and human labour required to produce these compositions raise questions about the relationship between craftsmanship and commercial scalability. The design can scale. Can the craftsmanship?',
+
+    'What emerges is not an argument against the commercialisation of art, but an examination of what happens when artistic identity enters the marketplace. A garment can exist simultaneously as art and commodity, just as a symbol can carry personal significance while acquiring an entirely different meaning in the eyes of its audience.',
+
+    'Perhaps the greatest freedom the creator economy can offer an artist is not the ability to produce more, but the ability to decide what deserves to be reproduced, what deserves to remain singular, and what should never be compromised in the pursuit of growth.',
+
+    'Art is commerce. But commerce should not determine the entirety of what art can become.',
+
+    '— Mo Alimi, Editor, Art All Day',
+  ],
+},
 
 ]
 

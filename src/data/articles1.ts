@@ -108,6 +108,13 @@ import melissa4 from '../assets/melissa4.webp'
 import melissa5 from '../assets/melissa5.webp'
 import melissa6 from '../assets/melissa6.webp'
 import melissaCover from '../assets/melissaCover.png'
+import hill1 from '../assets/hill1.webp'
+import hill2 from '../assets/hill2.webp'
+import hill3 from '../assets/hill3.webp'
+import hill4 from '../assets/hill4.webp'
+import hill5 from '../assets/hill5.webp'
+import hill6 from '../assets/hill6.webp'
+import robHillCover from '../assets/robHillCover.png'
 
 // type BodyB
 // lock =
@@ -5982,6 +5989,425 @@ intro:
   youtube: '',
 },
 
+'the-geometry-of-commerce': {
+  category: 'the-geometry-of-commerce',
 
+  title: 'The Geometry of Commerce',
 
+  author: 'Mo Alimi',
+
+  readTime: '11 min read',
+
+  publishedAt: '2026-12-14T00:00:00-07:00',
+
+  issueNumber: 16,
+
+  issue: 'Issue 16',
+
+  intro:
+    `Through the geometric world of Rob Hill, Mo Alimi examines colour, symbolism, cultural identity, and the economics of precision. From ancient Egyptian references to contemporary apparel, the essay explores how an artistic language acquires meaning beyond its origins and what happens when human craftsmanship enters an economy increasingly concerned with scalability.`,
+
+  heroImage: robHillCover,
+
+  heroImageCaption:
+    'ART ALL DAY, Issue 16 — Featuring Self-Love (2026) by Rob Hill',
+
+  body: [
+    `Born and raised in Los Angeles, Rob Hill's early life revolved around sports, friendships, and the popular culture of his generation. These everyday experiences would gradually shape his creative identity and influence the visual language he would later develop as an artist.`,
+
+    `By high school, he already had a sense of his creative direction. Spray paint, house paint, and whatever materials were available around the house became instruments of experimentation. There is something admirable about creativity born out of resourcefulness rather than abundance—the experience of building something from seemingly nothing.`,
+
+    `His early inspirations came from hip-hop, particularly Fabolous, fashion, and the visual culture of the 1990s. Apparel was everything to him.`,
+
+    `Listening to his interview with Chris Lang, From Coast Guard to Canvas, I felt that the title did not entirely do justice to the artist. The human behind the art appeared grounded in authenticity, placing considerable value on the experience of simply living.`,
+
+    `His reflections on television shows such as Martin, In Living Color, and The Fresh Prince of Bel-Air particularly caught my attention. He spoke about the colours, information, and messages these programmes brought into our lives.`,
+
+    `I had never thought about them from that perspective.`,
+
+    `Perhaps we underestimate how much of our artistic education takes place outside galleries, museums, and academic institutions. Television, music, and apparel were not merely forms of entertainment for an entire generation. They were sources of visual education, introducing relationships between colour, identity, humour, fashion, and cultural expression.`,
+
+    `But as much as I appreciate the human behind the art, let us dive into the art itself.`,
+
+    {
+      type: 'heading',
+      text: 'The Discipline of Imperfection',
+    },
+
+    {
+      type: 'image',
+      src: hill4,
+      alt: 'Geometric portrait by Rob Hill featuring a symmetrical face constructed from black, white, and earth-toned angular forms against an emerald-green background',
+      caption: 'Chess (2026) by Rob Hill',
+    },
+
+    `His geometric precision did not begin with perfection.`,
+
+    `Hill recalls learning how to use a paintbrush at a time when his lines were neither straight nor sharp. Using unsuitable paints on apparel was part of his education. What now characterises his artistic identity emerged through experimentation, repetition, and an increasing understanding of his materials.`,
+
+    `His military background offers an interesting perspective from which to consider the discipline, structure, and attention to detail apparent in his compositions.`,
+
+    `In Chess (2026), the human face is reconstructed through angular planes. The forehead, nose, lips, ears, and neck become architectural structures. Repeated diamonds establish a visual rhythm across the forehead, while narrow vertical stripes define the nose and interrupt the wider geometric patterns.`,
+
+    `The title introduces another dimension. The alternating black and white patterns of the garment recall a chessboard, while the organisation of the face suggests calculation and strategic placement. Every element appears to negotiate its position in relation to another.`,
+
+    `There are visual parallels with Cubism, particularly in the fragmentation of the human figure. However, where Cubist portraiture often destabilises conventional perspective, Hill frequently restores order through symmetry, repetition, and clearly defined boundaries.`,
+
+    `There is a certain militancy in the execution of these works. Every line appears to have a responsibility. Every colour occupies a carefully designated territory.`,
+
+    `Yet this discipline also introduces a limitation. The geometric system is occasionally so dominant that the face risks becoming an exercise in pattern rather than an expression of individual character.`,
+
+    `In Chess, however, that calculated arrangement finds a convincing relationship with the title. Strategy is communicated through the organisation of the image rather than through the literal depiction of a game.`,
+
+    `The apparent perfection of the finished work conceals the imperfect journey through which it was achieved.`,
+
+    {
+      type: 'heading',
+      text: 'The Complexity of a Simple Symbol',
+    },
+
+    `Hill draws inspiration from ancient Egyptian civilisation, reducing the pyramid to one of its simplest visual representations—the triangle.`,
+
+    `He speaks of his longstanding interest in the message behind art. Naturally, this invites an examination of the symbols through which that message is communicated.`,
+
+    `In The Illustrated Signs & Symbols Sourcebook, Adele Nozedar explores the triangle through the symbolic significance of the number three, encompassing the Christian Holy Trinity and the threefold nature of the Goddess.`,
+
+    `When resting on its base, the triangle is associated with fire, masculinity, and virility. Invert the same form and its associations change, becoming connected with water, the chalice, feminine powers, and the yoni.`,
+
+    `The equilateral triangle introduces further associations with harmony, divine authority, and the all-seeing eye of God. Nozedar also discusses the triangle as an expression of strength, both physically and metaphysically.`,
+
+    `The simplicity of the triangle conceals an extraordinary complexity of meaning.`,
+
+    `These interpretations do not invalidate Hill's Egyptian reference. They demonstrate that the presence of a geometric form alone cannot guarantee the communication of a particular cultural meaning.`,
+
+    `An artist may determine the origin of a symbol within his work, but he cannot necessarily determine its destination in the mind of the viewer.`,
+
+    `Without prior knowledge of Hill's intentions, I would not immediately associate every composition with ancient Egypt. Beyond the pyramid, the historical reference is not always visually explicit.`,
+
+    `Nevertheless, I can appreciate what looking towards an ancient African civilisation might represent for a Black artist navigating the complex landscape of race, ancestry, and belonging in America.`,
+
+    `But there is an important distinction between acknowledging that possibility and imposing it upon the artist. Black artistic expression should not be burdened with the expectation that every aesthetic decision must constitute a statement about race.`,
+
+    `Hill is equally entitled to explore geometry, colour, and beauty for their own expressive possibilities.`,
+
+    `The question, therefore, is not whether his work possesses sufficient cultural meaning. It is how that meaning becomes visible, and whether the language he has developed communicates something more expansive than its historical point of departure.`,
+
+    {
+      type: 'heading',
+      text: 'When Colour Takes Over Symbolism',
+    },
+
+    {
+      type: 'image',
+      src: hill3,
+      alt: 'Rob Hill geometric portrait featuring a brightly multicoloured face, dark patterned clothing, and a subdued blue background',
+      caption: 'Wearing My Black (2026) by Rob Hill',
+    },
+
+    `What I find particularly compelling in Hill's work is his sensitivity to colour.`,
+
+    `Compare Chess with Wearing My Black (2026). Where the former relies heavily on black, white, and earth tones, the latter introduces turquoise, magenta, orange, violet, yellow, and blue across the surface of the face.`,
+
+    `Against a subdued blue background and predominantly dark garment, the face becomes the centre of chromatic activity. Horizontal bands in the background offer a quiet counterpoint to the abrupt changes of colour and direction within the figure.`,
+
+    `The geometric vocabulary remains recognisable, but the emotional experience changes considerably.`,
+
+    `The title, however, makes this distinction more interesting. Wearing My Black presents a face that is almost the opposite of what a literal reading of black as a colour might suggest.`,
+
+    `Blackness, as an identity, is expressed through a multiplicity of colours rather than confined to a single pigment.`,
+
+    `The word wearing is equally significant. It introduces identity into the vocabulary of clothing, public presentation, and personal expression. The dark garment and multicoloured face establish a visual tension between black as a chromatic value and Blackness as a lived identity.`,
+
+    `Somewhere along the way, I find myself wondering when colour takes over symbolism.`,
+
+    `But Wearing My Black challenges the premise of my own question. Here, colour does not necessarily displace cultural meaning. It becomes one of the means through which that meaning is produced.`,
+
+    {
+      type: 'image',
+      src: hill2,
+      alt: 'Geometric portrait by Rob Hill featuring an earth-toned face, raised hand, intricately patterned multicoloured clothing, and a brilliant yellow background',
+      caption: 'Self-Love (2026) by Rob Hill',
+    },
+
+    `In Self-Love (2026), Hill adopts a different approach. Earth-toned facial planes are juxtaposed with elaborate, multicoloured apparel and a brilliant yellow background. The cooler turquoise collar creates a transition between the restrained facial tones and the visual complexity of the garment.`,
+
+    `The raised hand interrupts the rigid frontal arrangement found in several of his portraits. It introduces a bodily gesture into a visual language otherwise dominated by structure.`,
+
+    `The title invites me to read that gesture as an expression of self-acknowledgement. What interests me is that the figure remains available to the gaze of others. Self-love is not presented as withdrawal from the world but as a possible way of occupying it.`,
+
+    `The garment is visually demanding, yet the comparatively restrained treatment of the face allows the figure to maintain its presence. Colour and pattern enrich the subject without entirely consuming it.`,
+
+    `This is among the more balanced examples of Hill's portraiture. The geometry serves the figure rather than reducing the figure to a demonstration of technique.`,
+
+    `Nevertheless, the consistency of his facial constructions introduces a broader concern. A recognisable artistic language becomes less interesting when recognition is achieved at the expense of discovery.`,
+
+    `The challenge is not to abandon a distinctive style, but to prevent that style from becoming a formula.`,
+
+    {
+      type: 'image',
+      src: hill6,
+      alt: 'Dense geometric abstraction by Rob Hill composed of overlapping multicoloured triangles, angular lines, and interlocking geometric forms',
+      caption: 'Bridging Cultures (2026) by Rob Hill',
+    },
+
+    `In Bridging Cultures (2026), the human figure disappears, leaving geometry and colour to carry the composition independently.`,
+
+    `Triangles sit within triangles, interrupting one another through contrasting colours, shifting directions, and varying proportions. The eye is constantly moving. There is little visual silence.`,
+
+    `What makes the composition intriguing is the difference between the precision of its individual elements and the apparent disorder of their collective arrangement.`,
+
+    `The title complicates that experience. Different forms occupy a shared structure without surrendering their individual characteristics. Cultural coexistence becomes a possible reading of the composition rather than something represented literally.`,
+
+    `Yet the specific cultures remain difficult to identify. The work communicates multiplicity more convincingly than it communicates particular cultural histories.`,
+
+    `Its density also presents a formal limitation. Nearly every section demands attention, leaving little opportunity for the eye to establish a hierarchy. Technical complexity does not automatically produce expressive depth.`,
+
+    `Nevertheless, Bridging Cultures demonstrates how far Hill's geometric language has travelled from its original historical reference.`,
+
+    `The triangle is no longer simply a symbol. It has become a grammatical structure within his artistic language, establishing the rules through which colour communicates.`,
+
+    {
+      type: 'heading',
+      text: 'Beyond the Pyramid',
+    },
+
+    // {
+    //   type: 'image',
+    //   src: hill1,
+    //   alt: 'Side-profile geometric portrait by Rob Hill featuring angular earth-toned facial structures and a brightly patterned garment against a blue geometric background',
+    //   caption: 'Putting On A Face (2026) by Rob Hill',
+    // },
+
+    // `The more time I spend examining Hill's work, the more I discover cultural possibilities in places other than those to which the artist initially directs my attention.`,
+
+    // `In Putting On A Face (2026), muted browns, creams, and angular tonal variations construct the profile of a figure looking beyond the boundaries of the composition.`,
+
+    // `Unlike the frontal portraits, the profile allows the geometric planes to describe the contours of the skull without depending as heavily on bilateral symmetry.`,
+
+    // `Putting On A Face is an unusually revealing title for an artist who literally constructs faces from discrete geometric forms. It invites a consideration of identity as something assembled, negotiated, and presented.`,
+
+    // `The face appears deliberately constructed, but construction does not necessarily imply deception. The identities we present to the world are not always false simply because they have been consciously shaped.`,
+
+    // `More interesting to me, however, is the garment. Patterns reminiscent of African textiles coexist with paisley, gingham, polka dots, and other familiar fabric designs.`,
+
+    // `Different visual traditions occupy the same garment without becoming indistinguishable from one another.`,
+
+    // `Here, cultural identity begins to emerge not exclusively through the historical symbolism of the pyramid, but through the convergence of patterns associated with different experiences and traditions.`,
+        {
+          type: 'image',
+          src: hill1,
+          alt: 'Side-profile geometric portrait by Rob Hill featuring angular earth-toned facial structures, bandana motifs, and culturally diverse textile patterns against a blue geometric background',
+          caption: 'Putting On A Face (2026) by Rob Hill',
+        },
+
+        `The more time I spend examining Hill's work, the more I discover cultural possibilities in places other than those to which the artist initially directs my attention.`,
+
+        `In Putting On A Face (2026), muted browns, creams, and angular tonal variations construct the profile of a figure looking beyond the boundaries of the composition.`,
+
+        `Unlike the frontal portraits, the profile allows the geometric planes to describe the contours of the skull without depending as heavily on bilateral symmetry.`,
+
+        `Putting On A Face is an unusually revealing title for an artist who literally constructs faces from discrete geometric forms. It invites a consideration of identity as something assembled, negotiated, and presented.`,
+
+        `The face appears deliberately constructed, but construction does not necessarily imply deception. The identities we present to the world are not always false simply because they have been consciously shaped.`,
+
+        `More interesting to me, however, is the garment. Patterns reminiscent of African textiles coexist with paisley, gingham, polka dots, and other familiar fabric designs. Particularly significant are the bandana motifs, which evoke the street culture of Los Angeles and the visual codes historically associated with the Bloods and Crips.`,
+
+        `Within this context, colour is no longer merely an aesthetic consideration. The red and blue bandanas carry associations with affiliation, territory, identity, and belonging. An otherwise ordinary piece of fabric acquires social significance through the cultural environment in which it circulates.`,
+
+        `This brings me back to my earlier question about when colour takes over symbolism. Here, the distinction becomes considerably more difficult to establish. Colour itself becomes a symbol, capable of communicating social information without the assistance of language.`,
+
+        `What makes the garment particularly compelling is the coexistence of visual references that extend across different historical and geographical contexts. Patterns suggestive of African heritage occupy the same composition as motifs associated with contemporary Los Angeles street culture.`,
+
+        `Different histories occupy the same geometric structure without becoming indistinguishable from one another.`,
+
+        `I am not reading these references as evidence of personal gang affiliation, but as part of the visual culture of the environment in which Hill grew up. The significance lies in the ability of familiar patterns and colours to carry meanings beyond their decorative qualities.`,
+
+        `Perhaps Hill's cultural identity is communicated more convincingly through the garment than through the geometry of the face itself. Where the pyramid looks towards antiquity, the apparel brings us closer to the cultural environment that shaped his creative development.`,
+
+        `In this respect, Putting On A Face becomes more than an exploration of portraiture. It invites us to consider the relationship between the identity we construct, the identity we wear, and the meanings society assigns to both.`,
+            {
+      type: 'image',
+      src: hill5,
+      alt: 'Rob Hill geometric textile composition featuring layered triangular patterns, diverse fabrics, buttons, zippers, beads, and decorative materials',
+      caption: 'Finding your Lineage (2026) by Rob Hill',
+    },
+
+    `Finding your Lineage (2026) takes this relationship further.`,
+
+    `The composition appears to bring together fabrics, buttons, zippers, beads, and decorative elements within Hill's familiar geometric structure. Colour is no longer the only source of visual information. Texture and material become equally important.`,
+
+    `A button carries an association with clothing even when removed from its practical function. A zipper introduces the possibility of opening, closing, connecting, or separating. Fabric retains associations with the body, domestic life, fashion, and cultural inheritance.`,
+
+    `The significance of these materials does not depend entirely on their arrangement into triangles. Their associations exist before they enter the artwork.`,
+
+    `The title is particularly compelling. Finding suggests an ongoing search rather than an inheritance whose meaning has already been settled.`,
+
+    `The fragments remain individually distinguishable while participating in a larger composition. I read this as a persuasive material analogy for lineage: identity assembled through connections that do not require every difference to disappear.`,
+
+    `Unlike Bridging Cultures, where plurality is communicated primarily through colour and geometry, Finding your Lineage introduces the visible distinctions of material, texture, and ornament.`,
+
+    `The cultural proposition gains a more substantial physical foundation.`,
+
+    `Of the six works considered here, I find Finding your Lineage the most conceptually compelling. The materials do more than decorate the geometric framework. They expand what that framework is capable of communicating.`,
+
+    `I began this essay questioning the cultural significance of the pyramid. Yet here, I encounter a potentially richer cultural narrative through materials associated with everyday life.`,
+
+    `Rather than locating African identity exclusively in antiquity, the work allows us to consider identity as something continuously constructed through ancestry, popular culture, fashion, and individual experience.`,
+
+    `Hill's appreciation of hip-hop, his fascination with the visual culture of the 1990s, and his early experimentation with apparel begin to make greater sense alongside these compositions.`,
+
+    `Perhaps the pyramid provided the architectural foundation, but his lived experience furnished it.`,
+
+    {
+      type: 'heading',
+      text: 'The Body as a Canvas',
+    },
+
+    `Apparel was not an extension of Hill's artistic practice. It was one of its foundations.`,
+
+    `This distinction challenges the conventional separation between fine art and commercial design. A painting on canvas is readily recognised as art, while a painting on clothing is more readily associated with fashion or merchandise.`,
+
+    `Yet artistic intention does not become less meaningful simply because the surface upon which it exists has a practical function.`,
+
+    `A painting hanging on a gallery wall invites an audience into its space. A hand-painted garment travels with its wearer, occupying streets, workplaces, and social environments.`,
+
+    `The body becomes a moving exhibition space.`,
+
+    `The wearer also participates in the presentation of the artwork. Movement, environment, and personal identity introduce variables beyond the control of the artist. The garment acquires a social existence that differs from that of a stationary painting.`,
+
+    `It also acquires a different commercial life.`,
+
+    `A consumer may purchase a hand-painted garment without understanding its Egyptian references. The appeal of its colours, craftsmanship, and individuality may be sufficient.`,
+
+    `But this does not necessarily mean that its cultural significance has disappeared. An artwork can acquire new meanings through the lives of the people who wear it.`,
+
+    `Commerce, in this instance, becomes a means of circulation rather than merely a transaction.`,
+
+    `The garment exists simultaneously as an aesthetic object, a functional possession, and an expression of identity. These functions need not diminish one another.`,
+
+    {
+      type: 'heading',
+      text: 'The Economics of Precision',
+    },
+
+    `Following his time in San Francisco and his education at California College of the Arts, the post-pandemic years brought Hill to Denver, Colorado.`,
+
+    `New spaces opened new horizons.`,
+
+    `But looking at the complexity of his compositions, I find myself contemplating the economic implications of his creative process.`,
+
+    `The masking tape, patience, preparation, and physical labour required to achieve such geometric precision present an interesting contradiction. The finished work occasionally has an almost digitally manufactured appearance, yet its production is grounded in human effort.`,
+
+    `The consumer encounters the finished surface. What remains largely invisible is the preparation behind it: the separation of colours, the placement and removal of tape, and the repeated decisions required to maintain the integrity of each geometric boundary.`,
+
+    `This introduces a distinction between the value of an artistic design and the value of its execution.`,
+
+    `Hill's recognisable geometric language could translate into prints, apparel collections, collaborations, and numerous other commercial applications. Its visual identity is not confined to a particular surface.`,
+
+    `But reproducing a design is not the same as reproducing the craftsmanship behind it.`,
+
+    `The design can scale. Can the craftsmanship?`,
+
+    `Consider Finding your Lineage. A printed reproduction could preserve its geometric arrangement and much of its colour, yet lose the physical distinctions between fabric, ornament, and fastening that contribute to its conceptual strength.`,
+
+    `The reproduction would not necessarily be inferior as a commercial product. It would, however, offer a different artistic experience.`,
+
+    `This distinction matters because scalability is often discussed as though the object being reproduced remains unchanged throughout the process.`,
+
+    `In art, a change in production can also constitute a change in meaning.`,
+
+    `Mechanical reproduction, licensing, collaboration, and studio assistance offer different possibilities for commercial growth. None necessarily compromises artistic integrity. The important consideration is whether the method of reproduction preserves the qualities that give the original work its significance.`,
+
+    `There is also a limitation in the assumption that commercial growth must mean producing more objects. An artist may instead develop limited collections, distinguish originals from reproductions, or create value through the singularity of individual works.`,
+
+    `The limitations of production need not necessarily represent the limitations of the business.`,
+
+    `I am not proposing that Hill must scale his practice. Rather, his work provides an opportunity to question why scalability has become such a dominant expectation of creative enterprise.`,
+
+    `Perhaps the very thing that makes his work difficult to scale is also what makes it valuable: time.`,
+
+    {
+      type: 'heading',
+      text: 'The Creator Economy',
+    },
+
+    `The creator economy offers artists the possibility of establishing relationships with audiences beyond the traditional gallery system. The artist can increasingly occupy the roles of creator, distributor, entrepreneur, and brand.`,
+
+    `But independence introduces its own dependencies.`,
+
+    `Digital platforms reward visibility, consistency, and engagement. Commercial audiences develop expectations. The artist is encouraged not only to create but to remain recognisable while continually producing something new.`,
+
+    `A distinctive visual language becomes a commercial advantage because audiences learn to identify it. Yet that same recognition can create pressure to repeat the characteristics through which the artist first became successful.`,
+
+    `What begins as artistic identity can gradually become a commercial obligation.`,
+
+    `This is particularly relevant to Hill's practice. The consistency of his geometric language makes it immediately identifiable, but the works are most compelling when that language discovers possibilities beyond its established structure.`,
+
+    `Finding your Lineage is significant precisely because material experimentation extends the geometry beyond what colour and precision alone can accomplish.`,
+
+    `It demonstrates that artistic development does not necessarily require abandoning an established identity. Sometimes it requires allowing that identity to encounter unfamiliar materials, processes, and ideas.`,
+
+    `I am not interested in romanticising the financially struggling artist. There is nothing inherently noble about an artist being unable to sustain himself through his work. Nor does commercial success diminish artistic integrity.`,
+
+    `What interests me is the point at which commerce ceases to support artistic decisions and begins to determine them.`,
+
+    `The challenge for an artist with a recognisable visual identity is not simply finding an audience. It is retaining the freedom to surprise that audience.`,
+
+    {
+      type: 'heading',
+      text: 'The Geometry of Commerce',
+    },
+
+    `I began this essay questioning whether the Egyptian pyramid provided sufficient cultural meaning to sustain Hill's geometric language.`,
+
+    `The artworks made me reconsider the question itself.`,
+
+    `Chess finds meaning in calculated organisation. Wearing My Black complicates the relationship between colour and racial identity. Self-Love introduces a bodily gesture into an otherwise disciplined geometric system. Bridging Cultures explores coexistence through visual multiplicity, while Putting On A Face considers identity through the construction and presentation of the human figure.`,
+
+    `Finding your Lineage brings these concerns into the physical language of material inheritance.`,
+
+    `The pyramid establishes an origin, but it does not explain the entirety of what Hill has created.`,
+
+    `His work is not without limitations. The consistency of his geometric vocabulary occasionally risks becoming formulaic. In the denser abstractions, visual abundance can overwhelm compositional hierarchy. And the historical symbolism is not always independently legible.`,
+
+    `Yet his strongest works demonstrate that geometry can be considerably more than a vehicle for precision. It can organise cultural differences, reconstruct the human figure, and establish relationships between colour and material.`,
+
+    `What interests me most is not the triangle in isolation, but everything Hill has learned to do with it.`,
+
+    `This is also where the commercial significance of his practice becomes apparent. His visual language can move between portraiture, abstraction, textiles, and apparel without necessarily losing its identity.`,
+
+    `But while that language is transferable, the physical and conceptual qualities of individual works are not always transferable in equal measure.`,
+
+    `Commerce can expand the audience for an artwork while changing the conditions through which its meaning is experienced. Reproduction can preserve its appearance without preserving its material character. Recognition can reward an artistic identity while quietly discouraging its evolution.`,
+
+    `These are not arguments against commerce. They are arguments for understanding what is being commercialised.`,
+
+    `The artist's responsibility is not to protect every work from reproduction, nor to remain deliberately inaccessible. It is to recognise which qualities can travel freely and which derive their significance from the singular conditions of their creation.`,
+
+    `Perhaps the greatest freedom the creator economy can offer an artist is not the ability to produce more, but the ability to decide what deserves to be reproduced, what deserves to remain singular, and what should never be compromised in the pursuit of growth.`,
+
+    `Art is commerce.`,
+
+    `But commerce should not determine the entirety of what art can become.`,
+
+    `— Mo Alimi`,
+
+    `ART ALL DAY | Art Is Commerce`,
+
+    {
+      type: 'heading',
+      text: 'References',
+    },
+
+    `Adele Nozedar, The Illustrated Signs & Symbols Sourcebook. Entry on the triangle.`,
+
+    `Chris Lang, From Coast Guard to Canvas. Interview with Rob Hill.`,
+
+    `All featured artworks are by Rob Hill.`,
+  ],
+
+  images: [],
+
+  youtube: '',
+},
 }
