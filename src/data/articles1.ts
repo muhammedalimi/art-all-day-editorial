@@ -5990,7 +5990,7 @@ intro:
 },
 
 'the-geometry-of-commerce': {
-  category: 'the-geometry-of-commerce',
+  category: 'culture-criticism',
 
   title: 'The Geometry of Commerce',
 
